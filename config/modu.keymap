@@ -304,7 +304,7 @@
 &kp LSHFT    &trans        &kp LEFT        &kp DOWN          &kp RIGHT          &kp PG_DN    &trans          &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp KP_MINUS     &kp EQUAL
 &kp LSHFT    &kp LC(A)     &kp LC(X)       &kp LC(C)         &kp LC(V)          &trans       &mkp LCLK       &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_MULTIPLY  &kp KP_DOT
 &trans       &trans        &trans          &trans            &trans             &trans       &trans          &trans     &trans     &mkp LCLK  &kp KP_DIVIDE    &kp KP_ENTER
-&bootloader  &trans   &kp LEFT_SHIFT                                                    &trans          &trans     &trans     &trans
+&bootloader  &kp LSHFT     &kp LEFT_SHIFT                                                    &trans          &trans     &trans     &trans
             >;
         };
 
